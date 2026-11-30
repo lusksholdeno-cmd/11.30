@@ -1,0 +1,13 @@
+/* 页面专属配色写在这里，保持下载的 ui/card.jsx 可复用。 */
+#about-cards .about-card {
+  min-width: 0;
+  border-style: solid;
+  border-color: var(--line);
+}
+#about-cards .about-card h3 { margin: 0; font-size: 23px; line-height: 1.4; }
+#about-cards .about-card h3 span { float: right; color: #599878; }
+#about-cards .about-card p { margin: 0; font-size: 15px; line-height: 1.9; }
+#about-cards [data-slot="card-header"] { min-height: 94px; }
+#about-cards [data-slot="card-footer"] { margin-top: auto; }
+#about-cards .about-card-yellow { background: #fff1bc; color: #263d36; border-color: #b6a56f; }
+#about-cards .about-card-lavender { background: #e9e5f5; color: #263d36; border-color: #b0a6c9; }

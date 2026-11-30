@@ -1,0 +1,14 @@
+.ui-button {
+  padding: 9px 17px;
+  border: 1.5px solid #263d36;
+  border-radius: 8px;
+  background: #fff1bc;
+  color: #263d36;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  box-shadow: 2px 2px #263d36;
+}
+.ui-button:hover { background: #ffe798; }
+.ui-button:active { transform: translate(1px, 1px); box-shadow: 1px 1px #263d36; }
+.ui-button:focus-visible { outline: 3px solid #de9844; outline-offset: 4px; }
